@@ -48,17 +48,13 @@ Conhecimentos em:
 
 ## 🎯 Objetivos profissionais
 
-Busco oportunidades de início de carreira e nível Júnior na área de TI, especialmente em:
+Busco oportunidades na área de TI, especialmente em:
 
 - Desenvolvimento de Software / Full Stack.
 - Suporte Técnico e Infraestrutura de TI.
 - Operações de TI e administração de sistemas.
 
 Tenho interesse em aprender continuamente, enfrentar novos desafios e contribuir com equipes e projetos de tecnologia.
-
-## 🌎 Experiência profissional
-
-- **Teleperformance:** 2 anos de experiência em ambiente corporativo, com atuação em atendimento bilíngue (Português/Inglês).
 
 ## 📫 Contato
 
@@ -69,5 +65,5 @@ Tenho interesse em aprender continuamente, enfrentar novos desafios e contribuir
 📍 Parnamirim, Rio Grande do Norte, Brasil.
 
 <p align="center">
-  <i>Última atualização: 07/12/2026</i>
+  <i>Última atualização: 12/12/2026</i>
 </p>
